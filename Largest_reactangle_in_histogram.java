@@ -12,7 +12,7 @@ public class Largest_reactangle_in_histogram {
         int ans = Integer.MIN_VALUE;
         int left = 0;
         int right = heights.length - 1;
-        while (left < right) {
+        while (left <= right) {
             int wdt = right - left;
             int hgt = Math.min(heights[left], heights[right]);
             int area = wdt * hgt;
