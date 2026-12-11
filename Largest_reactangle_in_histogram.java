@@ -2,8 +2,8 @@ package pkg;
 
 public class Largest_reactangle_in_histogram {
     public static void main(String[] args) {
-        // int[] heights = { 2, 1, 5, 6, 2, 3 };
-        int[] heights = { 2, 4 };
+        int[] heights = { 2, 1, 5, 6, 2, 3 };
+        // int[] heights = { 2, 4 };
         int ans = largestRectangleArea(heights);
         System.out.println(ans);
     }
@@ -14,10 +14,10 @@ public class Largest_reactangle_in_histogram {
         int left = 0;
         int right = heights.length - 1;
         while (left <= right) {
-            int wdt = right - left;
-            if (left == right){
-                wdt = 1;
-            }
+            int wdt = right - left+1;
+            // if (left == right){
+            //     wdt = 1;
+            // }
             int hgt = Math.min(heights[left], heights[right]);
             int area = wdt * hgt;
             ans = area > ans ? area : ans;
