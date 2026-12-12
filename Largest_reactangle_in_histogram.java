@@ -22,8 +22,10 @@ public class Largest_reactangle_in_histogram {
                 r++;
             }
             int wdt = r-l-1;
-            ans = Math
+            int newAns = maxHeight*wdt;
+            ans = Math.max(ans, newAns);
         }
+        return ans;
     }
 
     // using two pointer aproach
