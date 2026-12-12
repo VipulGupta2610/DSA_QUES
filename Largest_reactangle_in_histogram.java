@@ -7,30 +7,44 @@ public class Largest_reactangle_in_histogram {
         int ans = largestRectangleArea(heights);
         System.out.println(ans);
     }
-// brute force
-    static int largestRectangleArea(int [] heights){
 
+    // brute force
+    static int largestRectangleArea(int[] heights) {
+        int ans = Integer.MIN_VALUE;
+        for (int i = 0; i < heights.length; i++) {
+            int maxHeight = heights[i];
+            int l = i-0;
+            while (l>=0 && heights[l]>maxHeight) {
+                l--;
+            }
+            int r = i+1;
+            while (r<heights.length&& heights[r]>maxHeight) {
+                r++;
+            }
+            int wdt = r-l-1;
+            ans = Math
+        }
     }
 
     // using two pointer aproach
     // static int largestRectangleArea(int[] heights) {
-    //     int ans = Integer.MIN_VALUE;
-    //     int left = 0;
-    //     int right = heights.length - 1;
-    //     while (left <= right) {
-    //         int wdt = right - left;
-    //         if (right - left <=1){
-    //             wdt += 1;
-    //         }
-    //         int hgt = Math.min(heights[left], heights[right]);
-    //         int area = wdt * hgt;
-    //         ans = area > ans ? area : ans;
-    //         if (heights[left] < heights[right]) {
-    //             left++;
-    //         } else {
-    //             right--;
-    //         }
-    //     }
-    //     return ans;
+    // int ans = Integer.MIN_VALUE;
+    // int left = 0;
+    // int right = heights.length - 1;
+    // while (left <= right) {
+    // int wdt = right - left;
+    // if (right - left <=1){
+    // wdt += 1;
+    // }
+    // int hgt = Math.min(heights[left], heights[right]);
+    // int area = wdt * hgt;
+    // ans = area > ans ? area : ans;
+    // if (heights[left] < heights[right]) {
+    // left++;
+    // } else {
+    // right--;
+    // }
+    // }
+    // return ans;
     // }
 }
