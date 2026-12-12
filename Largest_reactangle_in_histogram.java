@@ -7,8 +7,10 @@ public class Largest_reactangle_in_histogram {
         int ans = largestRectangleArea(heights);
         System.out.println(ans);
     }
+// brute force
+    static int largestRectangleArea(int [] heights){
 
-
+    }
 
     // using two pointer aproach
     // static int largestRectangleArea(int[] heights) {
