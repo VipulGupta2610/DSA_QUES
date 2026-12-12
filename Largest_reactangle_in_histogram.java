@@ -13,7 +13,7 @@ public class Largest_reactangle_in_histogram {
         int ans = Integer.MIN_VALUE;
         for (int i = 0; i < heights.length; i++) {
             int maxHeight = heights[i];
-            int l = i-0;
+            int l = i-1;
             while (l>=0 && heights[l]>maxHeight) {
                 l--;
             }
