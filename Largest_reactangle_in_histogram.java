@@ -26,14 +26,10 @@ public class Largest_reactangle_in_histogram {
             while (r < heights.length && heights[r] >= maxHeight) {
                 r++;
             }
-
             int wdt = r - l - 1;
-
             int newAns = maxHeight * wdt;
-
             ans = Math.max(ans, newAns);
         }
-
         return ans;
     }
 
