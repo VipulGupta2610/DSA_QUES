@@ -15,7 +15,7 @@ public class Largest_reactangle_in_histogram {
 
     // brute force
     static int largestRectangleAreaBrute(int[] heights) {
-        int ans = 0;
+        int ans = Integer.MIN_VALUE;
         for (int i = 0; i < heights.length; i++) {
             int maxHeight = heights[i];
             int l = i - 1;
