@@ -20,6 +20,17 @@ public class SudokuSolver {
                 return false;
             }
         }
+                int sqrt = (int) (Math.sqrt(board.length));
+        int rowStart = r - r % sqrt;
+        int colStart = c - c % sqrt;
+        for (int i = rowStart; i < rowStart + sqrt; i++) {
+            for (int j = colStart; j < colStart + sqrt; j++) {
+                if (board[i][j] == n) {
+                    return false;
+                }
+            }
+        }
+        return true;
     }
 
 }
