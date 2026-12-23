@@ -5,6 +5,7 @@ public class SearchInSorted2DMatrix {
         int[][] matrix = new int[][] { { 1, 4, 7, 11, 15 }, { 2, 5, 8, 12, 19 }, { 3, 6, 9, 16, 22 },
                 { 10, 13, 14, 17, 24 }, { 18, 21, 23, 26, 30 } };
         int target = 5;
+        System.out.println(searchMatrix(matrix, target));
     }
 
     static boolean searchMatrix(int[][] matrix, int target) {
@@ -13,7 +14,7 @@ public class SearchInSorted2DMatrix {
         int n = matrix[m].length;
         int row = 0;
         int col = n - 1;
-        while (row < m && col < n) {
+        while (row < m && col >=0 ) {
             if (matrix[row][col] == target) {
                 return true;
             } else if (target > matrix[row][col]) {
