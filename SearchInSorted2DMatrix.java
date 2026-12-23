@@ -6,5 +6,7 @@ public class SearchInSorted2DMatrix {
     }
     static boolean searchMatrix(int[][] matrix, int target) {
         // using binary search approach
+        int row = 0;
+        int col = matrix[row].length-1;
     }
 }
