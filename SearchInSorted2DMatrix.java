@@ -7,7 +7,7 @@ public class SearchInSorted2DMatrix {
         int target = 5;
         System.out.println(searchMatrix(matrix, target));
     }
-
+// correct and optimised solution
     static boolean searchMatrix(int[][] matrix, int target) {
         // using binary search approach
         int m = matrix.length;
