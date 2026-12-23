@@ -11,7 +11,7 @@ public class SearchInSorted2DMatrix {
     static boolean searchMatrix(int[][] matrix, int target) {
         // using binary search approach
         int m = matrix.length;
-        int n = matrix[m].length;
+        int n = matrix[0].length;
         int row = 0;
         int col = n - 1;
         while (row < m && col >=0 ) {
