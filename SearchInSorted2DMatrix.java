@@ -7,14 +7,15 @@ public class SearchInSorted2DMatrix {
         int target = 5;
         System.out.println(searchMatrix(matrix, target));
     }
-// correct and optimised solution
+
+    // correct and optimised solution
     static boolean searchMatrix(int[][] matrix, int target) {
         // using binary search approach
         int m = matrix.length;
         int n = matrix[0].length;
         int row = 0;
         int col = n - 1;
-        while (row < m && col >=0 ) {
+        while (row < m && col >= 0) {
             if (matrix[row][col] == target) {
                 return true;
             } else if (target > matrix[row][col]) {
